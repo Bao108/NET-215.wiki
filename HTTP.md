@@ -24,3 +24,18 @@
 
 **If-Modified-Since**: If the page has not changed since this date, we can use the cached version on the client.
 
+---
+
+## Response Headers
+
+Cache-Control: How long to cache the page on the client
+
+Content-Type: The type of content being returned
+- Used by clients to decide what program to use to display the data.
+
+Last-Modified: When the page was last modified
+ - If before the date from "If-Modified-Since", use the cached page instead
+
+---
+
+
