@@ -12,7 +12,9 @@
 
 # GET
 
+```text
 Sends Data within the message URL
+```
 
 - GET can be cached
 - GET remains in the browser history
@@ -20,7 +22,9 @@ Sends Data within the message URL
 
 # POST
 
+```text
 Sends data within the body of the message
+```
 
 POST messages are slightly more secure:
  - POST messages are not cached
