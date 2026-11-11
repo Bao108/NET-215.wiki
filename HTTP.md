@@ -16,6 +16,11 @@
 Sends Data within the message URL
 ```
 
+ex. GET /test/demo_form.asp?first_name=ethan&last_name=walker HTTP/1.1 
+
+    Host:demo-site.com
+
+
 - GET can be cached
 - GET remains in the browser history
 - GET has length restrictions
@@ -25,6 +30,13 @@ Sends Data within the message URL
 ```text
 Sends data within the body of the message
 ```
+
+ex. POST /test/demo_form.asp HTTP/1.1
+
+    Host: demo-site.com
+
+    first_name=ethan&last_name=walker
+
 
 POST messages are slightly more secure:
  - POST messages are not cached
