@@ -9,8 +9,29 @@
 
 **Content**: The content being returned to the client
 
----
 
+# GET & POST 
+
+Sends Data within the message URL
+
+# POST
+
+Sends data within the body of the message
+
+POST messages are slightly more secure:
+ - GET can be cached; POST messages are not
+ - GET remains in the browser history; POST does not
+ - GET has length restrictions; POST does not
+---
+## Status code
+
+1XX = Informational 
+2XX = Sucessful
+3XX = Redirect
+4XX = Client Server
+5XX = Server Error
+
+---
 ## Request Headers
 
 **Host**: The domain name the browser is searching for
