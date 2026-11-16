@@ -16,15 +16,15 @@ Change ro (read-only) to rw (read-write)
 add "init=/bin/bash"
 
 
-ctrl + X to F10
+ctrl + X or F10 to exit
 
-In Grub Terminal
+In the GRUB terminal
 
 change password
 
 passwd [user]
 
-reboot -f
+reboot -f (force reboot)
 
 
 
