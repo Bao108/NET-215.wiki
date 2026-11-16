@@ -14,3 +14,17 @@ Change ro (read-only) to rw (read-write)
 <img width="929" height="64" alt="image" src="https://github.com/user-attachments/assets/1eb2822d-0c2b-466a-acd9-c9666b79374d" />
 
 add "init=/bin/bash"
+
+
+ctrl + X to F10
+
+In Grub Terminal
+
+change password
+
+passwd [user]
+
+reboot -f
+
+
+
