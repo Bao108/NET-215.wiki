@@ -75,3 +75,14 @@ first_name=ethan&last_name=walker
 | **Cache-Control** | How long to cache the page on the client | |
 | **Content-Type** | The type of content being returned | • Used by clients to decide what program to use to display the data. |
 | **Last-Modified** | When the page was last modified | • If before the date from "If-Modified-Since", use the cached page instead |
+
+---
+# http wireshark
+
+## Viewing the full conversation
+
+right click -> **follow** -> http stream 
+
+- $\color{red}{\text{The red is the START LINE and  REQUEST (Client Request)}}$
+
+- $\color{blue}{\text{The blue is the SERVER RESPONSE and the html body (Server Response)}}$
