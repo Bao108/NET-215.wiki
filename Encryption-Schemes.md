@@ -21,3 +21,14 @@ Uses Key pairs
 Pros: Easy Key exchange, more secure
 
 Cons: Slower, Complex
+
+---
+
+| Description | Term |
+|---|---|
+| The process of disguising text | Encryption |
+| The original undisguised text | Plaintext |
+| Undeniable proof that a user performed an activity | Non-repudiation |
+| Result of a hash function | Message Digest |
+| The method used to disguise text | Cipher |
+| Info that determines the output of a crypto algorithm | Key |
