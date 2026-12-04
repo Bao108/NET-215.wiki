@@ -1,5 +1,17 @@
 # [OUI](https://www.wireshark.org/tools/oui-lookup.html) 
 
+
+MAC addresses (Media Access Control)
+
+- 6 bytes – hex
+ example B8-AC-6F-CA-2A-E6
+
+o First 3 bytes are manufacturer address (Dell)
+   OUI
+
+o Last 3 uniquely identify the device.
+• Vendor/address
+
 ```text
 An OUI (Organizationally Unique Identifier) is the first 3 bytes (24 bits) of a 48-bit MAC address that identifies the device manufacturer
 ```
