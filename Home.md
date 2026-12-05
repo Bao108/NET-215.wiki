@@ -2944,4 +2944,3 @@ Can you do each of these **without looking**?
 - [ ] Symmetric vs asymmetric (pros/cons), certificates, TLS handshake in 4 steps
 - [ ] Every port and number in the [cheat sheet](#-numbers-you-must-memorize)
 
-**Good luck — you've got this. 🚀**
